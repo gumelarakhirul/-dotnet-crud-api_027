@@ -1,0 +1,6 @@
+@_dotnet_crud_api_027_HostAddress = http://localhost:5224
+
+GET {{_dotnet_crud_api_027_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
